@@ -1,223 +1,907 @@
-# HYPE-O-METER
+<div align="center">
+  <img src="./asset/HypeOMeter.png" alt="Hype-o-meter" width="100%"/>
+</div>
 
+# 📊 hype-o-meter
+
+> *"I opened LinkedIn for five minutes.*
+> *Seventeen people had reinvented the future.*
+> *Nobody had pushed a commit."*
+>
+> *— Kevin Sigmoid, 2026*
+
+**Deterministic hype detection. Because LinkedIn is not peer-reviewed.**
+
+[![License](https://img.shields.io/badge/License-BSD--4--Clause-yellow)](./LICENSE)
+[![Fortran](https://img.shields.io/badge/Fortran-Since%201957-734f96)](https://fortran-lang.org/)
+[![Kevin Approved](https://img.shields.io/badge/Kevin-Approved-ff69b4)](https://github.com/kevin-sigmoid-org)
+[![Runtime AI](https://img.shields.io/badge/Runtime%20AI-0%25-brightgreen)](https://github.com/kevin-sigmoid-org)
+[![LinkedIn Threat Level](https://img.shields.io/badge/LinkedIn%20Threat%20Level-Critical-red)](https://github.com/kevin-sigmoid-org)
+[![Dependencies](https://img.shields.io/badge/Runtime%20Frameworks-None-blue)](https://github.com/kevin-sigmoid-org)
+[![Thought Leadership](https://img.shields.io/badge/Thought%20Leadership-Under%20Investigation-orange)](https://github.com/kevin-sigmoid-org)
+
+---
+
+## The Problem
+
+Every morning, somewhere on LinkedIn:
+
+- Someone discovers a revolutionary technology.
+- Someone replaces an entire department with three AI agents.
+- Someone increases productivity by 847%.
+- Someone announces the death of a profession.
+- Someone sells a course about surviving the death of that profession.
+
+Kevin noticed a pattern.
+
+```mermaid
+flowchart TD
+    A[Discover a new technology] --> B[Declare everything else obsolete]
+    B --> C[Invent a productivity percentage]
+    C --> D[Add a personal transformation story]
+    D --> E[Call yourself a thought leader]
+    E --> F[Offer a free webinar]
+    F --> G[Sell a paid course]
+    G --> H[Discover another technology]
+    H --> B
+    F --> K[Kevin opens his terminal]
+    K --> L[Fortran enters the conversation]
 ```
-  _   ___   ______  _____        ___        __  __ _____ _____ _____ ____
- | | | \ \ / /  _ \| ____|      / _ \      |  \/  | ____|_   _| ____|  _ \
- | |_| |\ V /| |_) |  _|  _____| | | |_____| |\/| |  _|   | | |  _| | |_) |
- |  _  | | | |  __/| |___|_____| |_| |_____| |  | | |___  | | | |___|  _ <
- |_| |_| |_| |_|   |_____|      \___/      |_|  |_|_____| |_| |_____|_| \_\
 
-                   K E V I N   S I G M O I D   S Y S T E M S
-                           EST. 1957, APPARENTLY
+*The modern innovation lifecycle. According to Kevin.*
+
+---
+
+## The Anatomy of a LinkedIn Post
+
+```mermaid
+pie title The anatomy of a revolutionary LinkedIn post
+    "Actual technical information" : 5
+    "Personal branding" : 20
+    "Unverified productivity claims" : 15
+    "Artificial urgency" : 10
+    "Things that will change everything" : 25
+    "Selling something" : 25
+```
+
+*Illustrative satire. Not empirical data.*
+
+*Kevin refuses to manufacture statistics while criticizing manufactured statistics.*
+
+---
+
+## What is hype-o-meter?
+
+A deterministic, offline, multilingual text analyzer that measures hype, corporate jargon, commercial patterns and technical evidence signals.
+
+Written in **Fortran**.
+
+Yes. Fortran.
+
+The language was first released in 1957.
+
+Before:
+
+- LinkedIn.
+- The Internet.
+- Scrum.
+- Prompt engineering.
+- Cloud computing.
+- Your AI transformation consultant.
+- Your AI transformation consultant's AI transformation consultant.
+
+Kevin considers this an architectural advantage.
+
+```text
+LANGUAGE:           FORTRAN
+FIRST RELEASE:      1957
+LLM REQUIRED:       NO
+API KEY REQUIRED:   NO
+CLOUD REQUIRED:     NO
+SUBSCRIPTION:       NO
+VC FUNDING:         NO
+EXISTENTIAL CRISIS: OPTIONAL
 ```
 
 **Auditing the future of technology with the technology of 1957.**
 
-A deterministic, offline, multilingual text hype auditor written in **Fortran**.
-Yes, Fortran. The language predates the moon landing, the Internet and your
-AI-powered revolutionary productivity framework. Kevin considers this a feature.
+---
 
-No LLM. No API key. No telemetry. No network access at runtime. No Python,
-Node.js, JVM or container required to run it. A small C file handles OS-specific
-terminal and filesystem operations; all scoring and reporting are Fortran.
+## The Kevin Sigmoid Ecosystem
 
-And no precompiled executable. You will compile it yourself. Kevin believes
-compilation is a basic form of accountability.
+```mermaid
+flowchart TD
+    A[Modern professional suffering]
+    A --> B[Corporate meetings]
+    A --> C[Git repositories]
+    A --> D[LinkedIn publications]
 
-## Install
+    B --> E[meeting-entropy]
+    C --> F[commit-mood-ring]
+    D --> G[hype-o-meter]
 
-Clone the repository first:
+    E --> H[Python]
+    F --> I[Perl]
+    G --> J[Fortran]
 
-```sh
-git clone https://github.com/kevin-sigmoid-org/hype-o-meter.git
-cd hype-o-meter
+    H --> K[Kevin Sigmoid Org]
+    I --> K
+    J --> K
+
+    K --> L[Mathematics]
+    K --> M[Strong opinions]
+    K --> N[Absolutely no investors]
 ```
 
-**Linux / macOS**
+| Tool | Language | What Kevin investigates |
+|------|----------|-------------------------|
+| [meeting-entropy](https://github.com/kevin-sigmoid-org/meeting-entropy) | Python | Why your meeting should have been an email |
+| [commit-mood-ring](https://github.com/kevin-sigmoid-org/commit-mood-ring) | Perl | Why your developers commit on Sunday nights |
+| hype-o-meter | Fortran | Why your post should have remained a thought |
 
-```sh
-./install.sh
+*Different languages. Same disappointment.*
+
+---
+
+## How It Works
+
+```mermaid
+flowchart LR
+    A[Text input] --> B[Deterministic text normalization]
+    B --> C[54 rule families]
+
+    C --> D[Hype signals]
+    C --> E[Corporate jargon]
+    C --> F[Commercial patterns]
+    C --> G[Technical evidence signals]
+
+    D --> H[Weighted score]
+    E --> H
+    F --> H
+    G --> H
+
+    H --> I[Length normalization]
+    I --> J[Sigmoid function]
+    J --> K[Hype score]
+
+    D --> L[Shannon entropy]
+    E --> L
+    F --> L
+
+    L --> M[Terminal report]
+    K --> M
+
+    M --> N[Kevin delivers his verdict]
 ```
 
-The script finds GNU Fortran and a C compiler, offers to install missing compiler
-packages using your package manager, builds the executable and installs it into
-`~/.local/bin`. If necessary, add that directory to your shell's PATH:
+No neural networks.
 
-```sh
-export PATH="$HOME/.local/bin:$PATH"
-hype-o-meter --all --demo
+No embeddings.
+
+No probabilistic text generation.
+
+No agent asking another agent whether the first agent understood the problem.
+
+Just rules, mathematics and consequences.
+
+---
+
+## The Science™
+
+### 1. The weighted score
+
+Every rule has a weight.
+
+Positive weights identify hype signals.
+Negative weights identify evidence and methodology signals.
+
+Repeated occurrences are capped.
+
+```text
+R = Σ wᵢ × min(hᵢ, cᵢ)
 ```
 
-Automatic compiler installation supports APT, DNF/YUM, Zypper, Pacman, APK and
-XBPS. On macOS, use Homebrew (`brew install gcc`); Apple Command Line Tools may
-also be required. On other distributions, install GNU Fortran and a C compiler
-using the distribution's own package manager. Native compilation supports
-POSIX Linux systems with GNU Fortran; not every distribution or CPU has been
-independently tested.
+Where:
 
-`./install.sh --no-deps` only builds with an existing toolchain.
-`./install.sh --yes` authorizes installing missing compiler packages without the
-initial confirmation. `--prefix DIR` changes the installation prefix.
+- `wᵢ` = signed weight of rule i
+- `hᵢ` = number of detected occurrences
+- `cᵢ` = maximum scoring occurrences
+- `R` = raw weighted score
 
-**Windows (native x64; no WSL)**
+Kevin does not believe that saying "revolutionary" 500 times makes something 500 times more revolutionary.
 
-```powershell
-.\install.cmd
+---
+
+### 2. Length normalization
+
+A single buzzword in a short advertisement should not have the same influence as a single buzzword in a 2,000-word technical document.
+
+```text
+z = R / (12 × max(1, sqrt(words / 120)))
 ```
 
-Or use `powershell -NoProfile -ExecutionPolicy Bypass -File .\install.ps1`.
-The installer requires a matching native GCC/GFortran toolchain; it does not
-install, update, or remove packages. It never runs Pacman or Winget. Download a
-portable GCC/GFortran toolchain from [WinLibs](https://winlibs.com/) if needed,
-then point the installer to its `mingw64/bin` directory:
+This attenuates the influence of a fixed raw score as document length increases.
 
-```powershell
-.\install.cmd -CompilerBin C:\FortranPortable\mingw64\bin
+```mermaid
+xychart-beta
+    title "Same raw hype score, different document lengths"
+    x-axis ["120", "240", "480", "960", "1920", "3840"]
+    y-axis "Hype score (%)" 50 --> 100
+    line [88.1, 80.4, 73.1, 67, 62.2, 58.7]
 ```
 
-The script builds a native executable with statically linked GCC runtimes.
-It copies it to `%LOCALAPPDATA%\KevinSigmoid\bin` (override with `-Prefix`).
-Use `-AddToPath` only if you explicitly want to modify the persistent user PATH;
-otherwise run the executable using its full path. The current process PATH is
-restored after compilation. `-NoDeps` and `-Yes` are accepted for compatibility
-but do not install dependencies. Native Windows ARM64 is not validated. Non-ASCII
-Windows paths depend on the active system encoding; text inputs must be UTF-8.
+*Calculated using a constant raw score of +24.*
 
-For developers: `./build.sh` builds without installing anything. Set `FC` and
-`CC` to select the GNU Fortran and C compiler; `DEBUG=1` enables bounds checks.
-`BUILD_DIR` overrides the build directory.
+*Kevin reads documentation before judging it.*
 
-## Use it
+---
 
-```sh
-hype-o-meter --all --demo
-hype-o-meter --all post.txt
-hype-o-meter --all ./drafts
-hype-o-meter --all --text "Thrilled to announce our revolutionary AI-powered game changer!"
-cat post.txt | hype-o-meter --all --json
-hype-o-meter --all --json --fail-on 85 post.txt
+### 3. The sigmoid function
+
+Kevin has a surname.
+
+He intends to use it.
+
+```text
+                    100
+Hype(z) = ------------------------
+                 1 + e^(-z)
+```
+
+```mermaid
+xychart-beta
+    title "The Kevin Sigmoid Function"
+    x-axis ["-6", "-5", "-4", "-3", "-2", "-1", "0", "1", "2", "3", "4", "5", "6"]
+    y-axis "Hype score (%)" 0 --> 100
+    line [0.25, 0.67, 1.80, 4.74, 11.92, 26.89, 50, 73.11, 88.08, 95.26, 98.20, 99.33, 99.75]
+```
+
+```text
+100% |                               ************
+     |                           ****
+     |                         **
+     |                        *
+     |                      **
+ 50% |--------------------*----------------------
+     |                  **
+     |                 *
+     |               **
+     |           ****
+  0% |***********
+     +-------------------------------------------
+       Evidence          Neutral          Hype
+```
+
+A raw score of zero produces exactly 50%.
+
+Kevin has no mathematical prejudice against LinkedIn.
+
+Personally, however, he has concerns.
+
+---
+
+### 4. Bullshit Entropy
+
+Inherited from the philosophical foundations of
+[meeting-entropy](https://github.com/kevin-sigmoid-org/meeting-entropy).
+
+Shannon entropy measures the diversity of detected hype categories.
+
+```text
+S = -Σ pᵢ × log₂(pᵢ)
+```
+
+Where `pᵢ` is the proportion of positive rule hits belonging to category i.
+
+Repeating the same buzzword produces low category entropy.
+
+Combining artificial urgency, revolutionary claims, engagement bait, corporate jargon and commercial promises produces higher entropy.
+
+```mermaid
+graph TD
+    A[Positive rule hits] --> B{Category distribution}
+    B --> C[One dominant category]
+    B --> D[Multiple balanced categories]
+    C --> E[Low entropy]
+    D --> F[High entropy]
+    E --> G[Specialized bullshit]
+    F --> H[Diversified bullshit portfolio]
+```
+
+Entropy is reported in bits and as a normalized percentage.
+
+It measures diversity, not the truthfulness of a statement.
+
+---
+
+### 5. Hype Density
+
+```text
+Density = 100 × positive_hits / max(words, 1)
+```
+
+The number of detected positive rule hits per 100 words.
+
+This metric is particularly useful when comparing documents of different lengths.
+
+Because 20 hype signals in a 100-word post are not the same as 20 hype signals in a technical manual.
+
+Matches can overlap, so density can exceed 100.
+
+Entropy and density are reported independently of the sigmoid score.
+
+Kevin enjoys having more than one metric.
+
+Unlike your quarterly dashboard.
+
+---
+
+## The Bullshit Dictionary
+
+54 rule families in deep analysis mode.
+
+```mermaid
+mindmap
+    root((Hype Corpus))
+        Technological Hype
+            Revolutionary
+            Game changer
+            Disruption
+            Exponential growth
+        Corporate Bullshit
+            Synergy
+            Leverage
+            Workflow
+            Feedback
+            Paradigm
+        Engagement Bait
+            Comment interested
+            Artificial urgency
+            FOMO
+        Commercial Patterns
+            Free webinar
+            Sales funnel
+            Bait and switch
+        Unsupported Claims
+            Guaranteed results
+            Absolute generalizations
+            Metrics without methodology
+        Evidence Signals
+            Source code
+            Licenses
+            Reproduction instructions
+            Technical measurements
+            Explicit limitations
+```
+
+The corpus includes French, English, German and universal corporate vocabulary.
+
+Some expressions are perfectly legitimate in technical contexts.
+
+Kevin still identifies corporate jargon, but applies limited weights to ordinary terms.
+
+A workflow is not a crime.
+
+An AI-powered revolutionary workflow ecosystem might deserve further investigation.
+
+Run the following command to inspect every rule:
+
+```bash
 hype-o-meter --rules
 ```
 
-PowerShell users can use files directly or pipe UTF-8 bytes from a native command.
-Use `--text` for short command-line input; files are recommended for multiline
-or non-ASCII posts, especially on Windows.
+No secret algorithm.
 
-There are two analysis modes: basic (a focused set of rules) and `--all` / `--deep`
-(all 54 rules, including stylistic and technical evidence signals).
-`--all DIRECTORY` recursively scans all regular UTF-8 text files, not just
-files with particular extensions. It does not follow symlinks or Windows reparse
-points and skips common VCS/dependency directories. File paths are sorted to
-keep report order deterministic. Binary/invalid-UTF-8 files and files over 8 MiB
-are skipped during directory scans; explicit invalid files return an error.
-Traversal is limited to 64 levels and 10,000 files; exceeding the file count
-rejects the directory scan rather than returning an arbitrary subset.
+No proprietary AI model.
 
-The terminal report includes rule weights, capped contributions, matching terms,
-line numbers and an ASCII plot of the sigmoid. The progress animation is for
-entertainment, not a fabricated benchmark. Redirected output is non-animated.
-`--no-animation` and `--no-color` are independent; `--quiet` removes the banner,
-color and plot. `--json` emits JSON Lines without animations or banners.
+You can inspect exactly why Kevin is disappointed.
 
-## Why a sigmoid?
+---
 
-Kevin has a reputation to uphold.
+## The Corporate Contamination Index
 
-For every active rule \(i\), let `h_i` be its match count, `c_i` its cap and
-`w_i` its signed weight. Positive weights indicate hype signals; negative weights
-indicate evidence/methodology signals. The raw score is:
+Corporate language deserves its own investigation.
 
-```
-R = sum(w_i * min(h_i, c_i))
-z = R / (12 * max(1, sqrt(words / 120)))
-H = round(100 / (1 + exp(-z)))
-publication_value = 100 - H
-```
+| Expression | Kevin's interpretation |
+|------------|------------------------|
+| Synergy | Two departments doing what one could have done |
+| Feedback | An opinion with a calendar invitation |
+| Workflow | Sometimes useful. Frequently decorated |
+| Leverage | Using something, but with a higher salary |
+| Paradigm shift | Changing something with an expensive PowerPoint |
+| Circle back | Not now. Possibly never |
+| Clearly | Frequently followed by something unclear |
+| Concrètement | Frequently followed by something abstract |
+| Ecosystem | A collection of things that may not communicate |
+| Thought leadership | Having thoughts in public |
 
-### Bullshit entropy and density (1.1.0)
+*These descriptions are satire. The actual engine uses explicit weighted rules.*
 
-Inspired by [meeting-entropy](https://github.com/kevin-sigmoid-org/meeting-entropy/tree/main/corpus),
-`--all` includes independently regrouped French, English, German and universal
-corporate jargon vocabulary, with explicit low weights for ordinary words like
-`feedback`, `workflow` and `concrètement`. Corporate language is a stylistic
-signal, not proof of deception. Standalone oral fillers are counted only when
-they occupy an entire line. Sales invitations are labeled as commercial signals;
-`BAIT_AND_SWITCH` is triggered when a strong hype marker occurs on an earlier
-line than a commercial CTA. This detects a sequence, not intent. Clock-like
-`12h30` or `12 h 30` is no longer counted as a technical measurement.
+---
 
-Shannon entropy is computed from the distribution of positive rule-family hits:
+## The Commercial Funnel
 
-```
-p_i = h_i / sum(h_j for positive active rules j)
-S = -sum(p_i * log2(p_i))
-S_normalized = S / log2(number of active positive rule families)
-density = 100 * positive_hits / max(words, 1)
+Some publications are educational.
+
+Some publications are advertisements wearing an educational costume.
+
+```mermaid
+flowchart TD
+    A[Interesting technological observation]
+    A --> B[Predict the future]
+    B --> C[Create professional anxiety]
+    C --> D[Introduce the author as the solution]
+    D --> E[Invite readers to a free webinar]
+    E --> F[Commercial conversion]
+
+    B -. Strong hype signal .-> G[Hype-o-meter]
+    E -. Commercial CTA .-> G
+    G --> H[BAIT_AND_SWITCH]
+    H --> I[Kevin raises an eyebrow]
 ```
 
-Zero matches give zero entropy and density. Entropy is expressed in bits and
-as a normalized percentage; density counts potentially overlapping matches per
-100 words, so it can exceed 100. Neither metric affects the sigmoid score.
-The original corpus's YAML files, category weights and prose are not bundled.
+The `BAIT_AND_SWITCH` rule identifies a strong hype marker occurring on an earlier line than a commercial call to action.
 
-The Fortran implementation evaluates the logistic function in a numerically
-stable form. Caps prevent a repeated phrase from contributing indefinitely.
-The denominator attenuates the influence of a fixed score on longer documents.
-A score of 50 represents neutral/mixed signals, including a complete absence of
-matches. This is a fixed, hand-weighted model, not machine learning or an
-empirically calibrated probability. Its parameters are intentionally visible.
+It detects a sequence of textual signals.
 
-The 54 rule families include sales funnels, engagement bait, FOMO, unsupported
-numerical promises, exaggerated certainty, technical evidence, raw data,
-reproduction instructions, limitations, and runnable commands. `--rules` lists
-the entire dictionary and weights, including special pattern rules. Words are
-case-folded using ASCII and common Western European accented UTF-8 letters;
-phrases are matched at token boundaries on individual lines. Different phrases
-can overlap, and different rule families can match the same text. Reports list
-up to the first 32 matching lines per rule and count additional hits separately.
+It does not read minds, infer commercial intent or prove deception.
 
-A reference marker anywhere suppresses the unreferenced-numbers heuristic;
-it does **not** mean the reference is relevant, reachable or true. Code fences,
-quotations, negation, sarcasm and context are not semantically interpreted.
-It is possible to game the score, or for a serious technical text to score badly.
-Kevin measures surface signals, not your intelligence, honesty or actual merit.
+Kevin is a Fortran program.
 
-## Automation
+Not a judge.
 
-`--json` returns one JSON object per input; each directory scan appends a
-`directory_summary` object. Findings contain the rule ID, hits, signed weight,
-cap, weighted points, matched terms, up to 32 line locations and unlisted-hit
-count. JSON output contains no timestamps or random data. Diagnostics go to stderr.
+---
 
-Exit codes:
+## Terminal Dashboard
 
-- `0`: successful analysis; if no threshold was requested, regardless of score.
-- `1`: at least one score meets/exceeds `--fail-on N`.
-- `2`: argument, input or traversal error; overrides threshold status.
+```text
+ +----------------------------------------------+
+ | KEVIN SIGMOID SYSTEMS // HYPE-O-METER  1.1.0 |
+ +----------------------------------------------+
+   No neural networks were harmed in this audit.
+ [OK] Moral compass calibrated.
+```
 
-The Linux build and black-box tests were executed locally with GNU Fortran 14.2.
-The GitHub Actions workflow separately builds and tests on Linux, macOS and
-Windows. The workflow is not evidence that these other systems have already
-passed; check the actual Actions results after pushing.
+The terminal report provides:
 
-## Test the auditor
+- Detected rule families.
+- Exact matching expressions.
+- Occurrence counts.
+- Signed weighted contributions.
+- Matching line numbers.
+- Raw score.
+- Sigmoid position.
+- Hype score.
+- Publication value.
+- Shannon entropy.
+- Hype density.
+- ASCII visualizations.
+- Kevin's verdict.
 
-```sh
+And yes, there are terminal animations.
+
+Kevin could have made another JavaScript dashboard.
+
+Kevin chose dignity.
+
+---
+
+## A Real Audit
+
+Kevin was allowed to analyze the French README of
+[OculiX](https://github.com/oculix-org/Oculix),
+an open-source visual automation project.
+
+Even his creator is not immune.
+
+```text
+INPUT: OculiX README
+WORDS: 1954   LINES: 132   RULES: 54/54
+
+RULE                                 HITS   POINTS
+--------------------------------------------------
+CAPS                                   5        6
+SOURCE_CODE                            3      -12
+LICENSE                                3       -4
+ABSOLUTE_GENERALIZATION                1        4
+
+RAW WEIGHTED SUM: -6
+z = -0.12390771
+
+HYPE [###################.....................] 47/100
+PUBLICATION VALUE: 53/100
+
+BULLSHIT ENTROPY: 0.65002242 bits
+HYPE DENSITY: 0.30706244 hits / 100 words
+
+VERDICT: MIXED SIGNAL. THE JURY IS OUT.
+```
+
+*Actual execution under Windows, December 2026.*
+
+The audit exposed two limitations:
+
+- Technical acronyms can trigger capitalization rules.
+- A testing objective can be mistaken for an absolute claim.
+
+Kevin publishes his false positives.
+
+Kevin would like other benchmarking tools to consider doing the same.
+
+---
+
+## Installation
+
+You will compile it yourself.
+
+This is not a mistake.
+
+This is Fortran.
+
+### Linux / macOS
+
+```bash
+git clone https://github.com/kevin-sigmoid-org/hype-o-meter.git
+cd hype-o-meter
+./install.sh
+```
+
+If necessary:
+
+```bash
+export PATH="$HOME/.local/bin:$PATH"
+```
+
+The installer detects the required GNU Fortran and C compilers.
+
+On supported systems, it offers to install missing compiler packages.
+
+Already have your compilers?
+
+```bash
+./install.sh --no-deps
+```
+
+Kevin respects existing development environments.
+
+He learned this lesson the hard way.
+
+### Windows
+
+Use a native GCC/GFortran toolchain, such as
+[WinLibs](https://winlibs.com/).
+
+Extract it locally, then:
+
+```powershell
+git clone https://github.com/kevin-sigmoid-org/hype-o-meter.git
+cd hype-o-meter
+
+.\install.cmd -CompilerBin "C:\FortranPortable\mingw64\bin"
+```
+
+Run the newly compiled executable:
+
+```powershell
+.\build\hype-o-meter.exe --all --demo
+```
+
+The Windows installer does not install or update compiler packages.
+
+No Pacman.
+No Winget.
+No WSL.
+No surprise system upgrades.
+
+The persistent user PATH is only modified if explicitly requested with `-AddToPath`.
+
+### Supported platforms
+
+| Platform | Status |
+|----------|--------|
+| Linux | Build and regression tests executed |
+| Windows x64 | Native compilation and execution demonstrated |
+| macOS | Build supported; independent validation pending |
+
+The GitHub Actions workflow provides build and test jobs for all three platforms.
+
+---
+
+## Usage
+
+```bash
+# Kevin introduces himself
+hype-o-meter --all --demo
+
+# Audit a LinkedIn publication
+hype-o-meter --all post.txt
+
+# Audit your own README
+hype-o-meter --all README.md
+
+# Audit every supported text file in a directory
+hype-o-meter --all ./drafts
+
+# Audit something before posting it
+hype-o-meter --all --text "We are thrilled to announce our revolutionary AI-powered game changer!"
+
+# Inspect the entire corpus
+hype-o-meter --rules
+
+# Machine-readable judgment
+hype-o-meter --all --json post.txt
+
+# Kevin, but professionally restrained
+hype-o-meter --all --no-animation --no-color post.txt
+```
+
+Windows users can invoke the executable directly:
+
+```powershell
+.\build\hype-o-meter.exe --all post.txt
+```
+
+Text files should use UTF-8 encoding.
+
+Kevin accepts multilingual bullshit.
+
+---
+
+## The `--all` Flag
+
+Activates all 54 rule families.
+
+```text
+WARNING
+
+You are about to enable the complete
+Kevin Sigmoid detection arsenal.
+
+Possible consequences:
+
+- Questioning your personal branding strategy.
+- Deleting scheduled LinkedIn publications.
+- Discovering that your README contains marketing.
+- Rewriting your AI transformation announcement.
+- Recognizing your own vocabulary.
+- An uncomfortable conversation with yourself.
+
+Kevin recommends auditing your own content first.
+
+Kevin is aware that you will not.
+```
+
+When given a directory, the analyzer recursively inspects supported text files.
+
+It skips binary files, invalid UTF-8, oversized files and common dependency or version-control directories.
+
+Symbolic links and Windows reparse points are not followed.
+
+Kevin does not need to audit your entire operating system.
+
+---
+
+## Continuous Integration
+
+Your code has quality gates.
+
+Why shouldn't your marketing?
+
+```bash
+hype-o-meter --all --json --fail-on 85 README.md
+```
+
+| Exit code | Meaning |
+|-----------|---------|
+| 0 | Analysis completed successfully |
+| 1 | At least one score reached the requested threshold |
+| 2 | Argument, input or traversal error |
+
+```mermaid
+flowchart LR
+    A[Developer updates README] --> B[CI pipeline]
+    B --> C[Unit tests]
+    C --> D[Security checks]
+    D --> E[Hype-o-meter]
+    E --> F{Hype threshold reached?}
+    F -->|No| G[Continue pipeline]
+    F -->|Yes| H[Publication quality gate failed]
+    H --> I[Remove three revolutions and try again]
+```
+
+A deterministic quality gate for deterministic text signals.
+
+Fortran in your CI pipeline.
+
+In 2026.
+
+You're welcome.
+
+---
+
+## Is This Science or Satire?
+
+Yes.
+
+The mathematics is real.
+
+The implementation is real.
+
+The rule weights are explicit.
+
+The results are reproducible.
+
+The sarcasm is intentional.
+
+The interpretation remains heuristic.
+
+Hype-o-meter does not verify external facts, establish truth, understand irony, or measure the actual merit of a person or publication.
+
+A URL is not proof.
+
+A detected expression is not evidence of dishonesty.
+
+A low hype score does not certify accuracy.
+
+A high hype score does not prove deception.
+
+And the publication value is the mathematical complement of the hype score, not an independent editorial assessment.
+
+Kevin knows the difference between a metric and reality.
+
+This is apparently a competitive advantage.
+
+---
+
+## FAQ
+
+**Q: Why Fortran?**
+
+A: Because it works. Kevin did not need a venture capitalist to make that decision.
+
+**Q: Does it use artificial intelligence?**
+
+A: No AI is used by the runtime analysis engine.
+
+**Q: Is it agentic?**
+
+A: No. It executes instructions and terminates. A forgotten software engineering concept.
+
+**Q: Can I audit ChatGPT-generated content?**
+
+A: Yes. Kevin does not discriminate against silicon.
+
+**Q: Can I audit my CEO's LinkedIn posts?**
+
+A: Technically, yes. Organizationally, Kevin recommends discretion.
+
+**Q: Can I audit my own publications?**
+
+A: This is the intended first use. Statistically, Kevin suspects it will be the last.
+
+**Q: Why did my text receive exactly 50%?**
+
+A: Its weighted score is zero. It may contain no matching signals or equally weighted opposing signals.
+
+Kevin refuses to invent certainty.
+
+**Q: Can I fool the algorithm?**
+
+A: Yes. It is a transparent rule-based system.
+
+You could also write something useful.
+
+Kevin recommends the second option.
+
+**Q: Will it replace marketing departments?**
+
+A: No. Kevin refuses to announce the death of another profession merely to promote his own software.
+
+**Q: Is it scalable?**
+
+A: Please put that question into a text file and run the analyzer.
+
+---
+
+## Roadmap
+
+```mermaid
+timeline
+    title Kevin Sigmoid's Revolutionary Roadmap
+    1957 : Fortran released
+         : Humanity accidentally prepares the solution
+    2003 : LinkedIn launched
+         : The problem begins
+    2022 : Generative AI goes mainstream
+         : The problem acquires a GPU
+    December 2026 : Hype-o-meter 1.0
+                  : Deterministic judgment
+                  : ASCII terminal animations
+    Version 1.1 : 54 rule families
+                : Shannon entropy
+                : Commercial sequence detection
+                : Corporate jargon investigation
+    Future : Better contextual rules
+           : More languages
+           : Fewer false positives
+           : Kevin remains unimpressed
+```
+
+No promise of artificial general intelligence.
+
+No autonomous agent marketplace.
+
+No blockchain integration.
+
+No roadmap announcing a roadmap.
+
+---
+
+## Contributing
+
+Found an expression Kevin missed?
+
+Open a PR.
+
+Found a false positive?
+
+Open an issue.
+
+Found a mathematical error?
+
+Please report it before someone creates a certification course about it.
+
+```bash
+git clone https://github.com/kevin-sigmoid-org/hype-o-meter.git
+cd hype-o-meter
+
 ./build.sh
 python3 tests/test_hype.py
+```
+
+Python is used by the regression tests, not by the runtime engine.
+
+```bash
 DEBUG=1 ./build.sh
 python3 tests/test_hype.py
 ```
 
-Python is a development/test dependency only. Tests verify the real sigmoid
-against an independent implementation, word boundaries, French accents,
-positive/negative weights, caps, line positions, determinism, directory scans,
-exit codes, malformed input, and fuzz cases. No AI generates the expected values
-at runtime.
+Contributions are welcome.
+
+Especially those that improve detection without manufacturing additional false positives.
+
+Kevin would rather miss a buzzword than invent a fact.
+
+---
 
 ## License
 
-MIT. See [LICENSE](LICENSE). The license family has roots in the mid-1980s;
-the modern text is used here. Copyright remains dated 2026.
+BSD-4-Clause — Original or Old License.
 
-*No AI was required to detect your AI bullshit.*
+A vintage license for a vintage programming language.
+
+See [LICENSE](LICENSE).
+
+The corporate vocabulary was inspired by
+[meeting-entropy](https://github.com/kevin-sigmoid-org/meeting-entropy).
+
+---
+
+*A kevin-sigmoid-org project.*
+
+*Built with Fortran, mathematics, a small amount of C,
+strong opinions and an unfortunate familiarity with LinkedIn.*
+
+```text
+"They told me artificial intelligence would change everything.
+
+ I checked.
+
+ It changed the vocabulary."
+
+                         — Kevin Sigmoid
+```
+
+**No AI was required to detect your AI bullshit.**
+
+🧠
