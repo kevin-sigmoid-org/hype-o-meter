@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./asset/HypeOMeter.png" alt="Hype-o-meter" width="100%"/>
+  <img src="./assets/HypeOMeter.png" alt="Hype-o-meter" width="100%"/>
 </div>
 
 # 📊 hype-o-meter
