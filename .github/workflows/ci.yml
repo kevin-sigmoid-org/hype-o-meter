@@ -1,0 +1,51 @@
+name: Audit the auditor
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  unix:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Compile on the user's behalf (for tests only)
+        run: ./install.sh --yes --prefix "$RUNNER_TEMP/kevin"
+      - name: Audit the auditor
+        run: HYPE_EXE="$RUNNER_TEMP/kevin/bin/hype-o-meter" python3 tests/test_hype.py
+      - name: Bounds-checked build
+        if: runner.os == 'Linux'
+        run: DEBUG=1 ./build.sh && python3 tests/test_hype.py
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: msys2/setup-msys2@v2
+        with:
+          msystem: UCRT64
+          update: true
+          install: >-
+            mingw-w64-ucrt-x86_64-gcc
+            mingw-w64-ucrt-x86_64-gcc-fortran
+      - name: Locate compiler installation
+        shell: msys2 {0}
+        run: echo "KEVIN_MSYS_ROOT=$(cygpath -w /)" >> "$GITHUB_ENV"
+      - name: Compile locally and install
+        shell: pwsh
+        run: ./install.ps1 -NoDeps -MsysRoot "$env:KEVIN_MSYS_ROOT" -Prefix "$env:RUNNER_TEMP/kevin"
+      - name: Audit the auditor
+        shell: pwsh
+        run: |
+          $env:HYPE_EXE = "$env:RUNNER_TEMP/kevin/hype-o-meter.exe"
+          python tests/test_hype.py
